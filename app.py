@@ -10,7 +10,7 @@ with open("Electrictybill.pkl", "rb") as f:
 st.title("Electrictybill")
 st.caption("Machine learning Based Electrictybill")
 
-st.subheader("enter detsils")
+st.subheader("enter details")
 
 Fan = int(st.number_input("Fan", value=0))
 
